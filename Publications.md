@@ -35,11 +35,7 @@ This page houses my list of publications and is always up to date. Published wor
 
 * <u>Wirtz, M. A.</u>, & Pfenninger, S. E. (accepted). Solving crime in the second language. A virtual reality study on eyewitness testimony among young-adult and midlife learners of German in Switzerland. *Bilingualism: Language and Cognition*.
 
-* Pfenninger, S. E., <u>Wirtz, M. A.</u>, & Steiner, L. (accepted). Capturing moment-to-moment fluctuations with Vinvara: A software replication. *Research Methods in Applied Linguistics*.
-
 * <u>Wirtz, M. A.</u>, Rossmanith, A., Zbinden, L., & Pfenninger, S. E. (accepted). A three-pronged approach to pinpointing a threshold: Using intensive longitudinal methods to identify continuity vs. cut-off points in L2 development across retirement age. *Language Learning*. 
-
-* <u>Wirtz, M. A.</u> (2026). *Soziolinguistische Variation über die Lebensspanne in Erst- und Zweitsprache. Zum Einfluss von wesentlichen Lebensereignissen und psycho-sozialen Faktoren*. Cumulative habilitation thesis consisting of 12 articles (488 pages, incl. 52 pages of introductory material, i.e., *Manteltext*).
 
 * <u>Wirtz, M. A.</u>, & Pfenninger, S. E. (accepted). A methodological roadmap of future research agendas for variationist SLA. In M. Howard (ed.), *Sociolinguistic variation in an additional language: Contemporary directions in crosslinguistic perspective*. De Gruyter. 
 
@@ -47,9 +43,13 @@ This page houses my list of publications and is always up to date. Published wor
 
 * Pfenninger, S. E., & <u>Wirtz, M. A.</u> (accepted). Age and good language learners. In C. Griffiths (ed.), *Lessons from Good Language Learners* (2nd ed.). Cambridge University Press.
 
-* <u>Wirtz, M. A.</u>, Elspaß, S., & Möller, R., Pickl, S., Niehaus, K. (accepted). Mapping real-time language stability and change in colloquial German: A 20-year trend study. *Zeitschrift für Dialektologie und Linguistik*.
-
 * <u>Wirtz, M. A.</u>, & Schleef, E. (accepted). Investigating variation and change using experimental approaches. In Y. Asahi, A. D’Arcy, & P. Kerswill (eds.), *Routledge Handbook of Variationist Sociolinguistics*. Routledge.
+
+* <u>Wirtz, M. A.</u> (2026). *Soziolinguistische Variation über die Lebensspanne in Erst- und Zweitsprache. Zum Einfluss von wesentlichen Lebensereignissen und psycho-sozialen Faktoren*. Cumulative habilitation thesis consisting of 12 articles (488 pages, incl. 52 pages of introductory material, i.e., *Manteltext*).
+
+* <u>Wirtz, M. A.</u>, Elspaß, S., & Möller, R., Pickl, S., Niehaus, K. (2026). Mapping real-time language stability and change in colloquial German: A 20-year trend study. *Zeitschrift für Dialektologie und Linguistik*. [DOI](https://biblioscout.net/en/article/10.25162/zdl-2026-0006)
+
+* Pfenninger, S. E., <u>Wirtz, M. A.</u>, & Steiner, L. (2026). Capturing moment-to-moment fluctuations with Vinvara: A software replication. *Research Methods in Applied Linguistics*. [DOI](https://www.sciencedirect.com/science/article/pii/S2772766126001023)
 
 * <u>Wirtz, M. A.</u>, Pfenninger, S. E., Rossmanith, A., & Zbinden, L. (2026). Continuity vs. cut-off points in SLA across the lifespan: From significant life events to biologically regulated thresholds. In C. Wright, T. Piske, A. Steinlein, P. Peltonen (eds.), *Context Matters*. Multilingual Matters. [DOI](https://www.degruyterbrill.com/document/doi/10.21832/9781800413467-011/html)
 
