@@ -49,7 +49,7 @@ This page houses my list of publications and is always up to date. Published wor
 
 * <u>Wirtz, M. A.</u>, Elspaß, S., & Möller, R., Pickl, S., Niehaus, K. (2026). Mapping real-time language stability and change in colloquial German: A 20-year trend study. *Zeitschrift für Dialektologie und Linguistik*. [DOI](https://biblioscout.net/en/article/10.25162/zdl-2026-0006)
 
-* Pfenninger, S. E., <u>Wirtz, M. A.</u>, & Steiner, L. (2026). Capturing moment-to-moment fluctuations with Vinvara: A software replication. *Research Methods in Applied Linguistics*. [DOI](https://www.sciencedirect.com/science/article/pii/S2772766126001023)
+* Pfenninger, S. E., <u>Wirtz, M. A.</u>, & Steiner, L. (2026). Capturing moment-to-moment fluctuations with Vinvara: A software replication. *Research Methods in Applied Linguistics*. [DOI](https://www.sciencedirect.com/science/article/pii/S2772766126001023) [(Open data)](https://osf.io/jsr38/overview?view_only=555d2b12778740f3b5626e563b90bb29)
 
 * <u>Wirtz, M. A.</u>, Pfenninger, S. E., Rossmanith, A., & Zbinden, L. (2026). Continuity vs. cut-off points in SLA across the lifespan: From significant life events to biologically regulated thresholds. In C. Wright, T. Piske, A. Steinlein, P. Peltonen (eds.), *Context Matters*. Multilingual Matters. [DOI](https://www.degruyterbrill.com/document/doi/10.21832/9781800413467-011/html)
 
