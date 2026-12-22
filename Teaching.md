@@ -4,7 +4,7 @@ title: "Teaching & Supervision"
 ---
 
 <p align="center">
-  <img width="200" height="200" src="/images/TeachingPhoto.png">
+  <img width="200" src="/images/New_Picture4.png">
 </p>
 
 This page houses a list of courses and workshops I have taught including teaching activities in both university and non-university settings. Below I also list the student theses I have (co-)supervised. 
