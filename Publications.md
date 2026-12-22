@@ -14,7 +14,9 @@ This page houses my list of publications and is always up to date. Published wor
 > ## In Preparation / Under Contract
 
 * Fischlhammer, L., & <u>Wirtz, M. A.</u> (in prep.). Real-time change in writing patterns and the effects of writing device on linguistic (in-)stability.
-  
+
+* Kanwit, M., Grammon, D., & <u>Wirtz, M. A.</u> (in preparation, invited contribution). Second language acquisition and language contact in study abroad and immigration contexts. In L. Sánchez & E. Mayer (Hrsg.), *Handbook of Second Language Acquisition and Language Contact*.
+
 <br>
 
 > ## (Revisions) Under Review
