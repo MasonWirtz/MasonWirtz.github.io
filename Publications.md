@@ -4,7 +4,7 @@ title: "Publications"
 ---
 
 <p align="center">
-  <img width="200" src="/images/New_Picture1.png">
+  <img width="200" src="/images/New_Picture2.png">
 </p>
 
 This page houses my list of publications and is always up to date. Published work and submitted manuscripts will be added on a rolling basis. The interested reader is also referred to my [osf](https://osf.io/gn4m7/) account for the most up-to-date data and projects. As soon as pre- and/or postprints are available, they will be linked to this page and uploaded to my [ResearchGate](https://www.researchgate.net/profile/Mason-Wirtz) account.  
