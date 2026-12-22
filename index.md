@@ -4,7 +4,7 @@ title: "Dr. Mason A. Wirtz"
 ---
 
 <p align="center">
-  <img width="200" height="200" src="/images/New_HomePage.png" />
+  <img width="200" src="/images/New_HomePage.png" />
 </p>
 
 
