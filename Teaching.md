@@ -103,3 +103,14 @@ This page houses a list of courses and workshops I have taught including teachin
 
 * **Ramona Meier** (2025, MA Thesis, University of Zurich): “A web of interdependency. Investigating the causality of underlying third age learners’ EFL learning process” (joint supervision with Prof. Simone Pfenninger).
 
+* **Svenja Früh** (2026, MA thesis, University of Zurich): “Practising job interviews with AI avatars: Effects of task repetition on L2 fluency and self-praise performance”.
+
+* **Dominik Mühlheim** (Spring 2026, BA thesis, University of Zurich): “Hopp Rhyntl. On the Differences between Language Attitudes towards the Traditional Dialect and Innovative Variants and their Correlation with Age and Immigration within the Rhine Valley”.
+
+* **Chiara Graetz** (Fall 2026, BA thesis, University of Zurich): “Putting Two and Two Together. The Role of Proficiency and Perceived Compositionality in English Idiom Comprehension”.
+
+* **Seraina Wyss** (2026–2027, MA thesis, University of Zurich): “Real-time manifestations of accent-based biases and causal relations between hirability, professionalism, and likability in job interview settings”.
+
+
+
+
