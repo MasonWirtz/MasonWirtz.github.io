@@ -23,7 +23,7 @@ This page houses my list of speeches at (inter-)national academic conferences, i
 
 > # Invited Talks / Guest Lectures
 
-* <u>Wirtz, M. A.</u> (10.12.2026). Von *wääß* und *woaß* zu *weiß*? Erfolgsgeschichten und Hürden bei der statistischen Modellierung von (Non-)Standard-Variation in der deutschen Alltagssprache. Universität Münster / Landschaftsverband Westfalen-Lippe (LWL).
+* <u>Wirtz, M. A.</u> (10.12.2026). Von *wääß* und *woaß* zu *weiß*? Erfolgsgeschichten und Hürden bei der statistischen Modellierung von (Non-)Standard-Variation in der deutschen Alltagssprache. Universität Münster / Landschaftsverband Westfalen-Lippe (LWL) – cancelled.
 
 * <u>Wirtz, M. A.</u> (02.11.2026). Sociolinguistics meets SLA: Inter- und intra-individuelle Variation in der L2 soziolinguistischen Entwicklung. Guest lecture in the lecture series: *Mehrsprachigkeit*. University of Regensburg, Germany.
 
@@ -52,9 +52,13 @@ This page houses my list of speeches at (inter-)national academic conferences, i
 
 > # (Upcoming) Conference Presentations
 
+* <u>Wirtz, M. A.</u> (accepted). Chunking over time: A first look at developmental pathways of formulaic language among newly arrived migrant students in secondary school. *Bridging the Linguistic Evidence Gap: Research on Language Development of Newly Arrived Migrant Students in European Schools*. Gießen, Germany.
+
+* <u>Wirtz, M. A.</u>, Rossmanith, A., & Pfenninger, S. (accepted). A retirement–pragmatics nexus? Cognitive underpinnings of reference production across retirement (Panel: ‘The linguistic individual’, organized by A. Bohmann, A. Andreou, & R. Daugs). *International Society for the Linguistics of English (isLE)*. Leuven, Belgium.
+
 * Pfenninger, S., <u>Wirtz, M. A.</u>, Rossmanith, A., & Ziehli, A. (12.11.2026). Variation in (second) language use and development across retirement age. *Aging Network.* Lausanne, Switzerland.
 
-* <u>Wirtz, M. A.</u>, & Pfenninger, S. (07.10.2026). Becoming bilingual within and beyond the classroom: Evidence from an 8-year longitudinal study with repeated measurements. *Symposium on Diversity in Early Multilingualism.* Zurich, Switzerland.
+* Pfenninger, S., & <u>Wirtz, M. A.</u> (07.10.2026). Becoming bilingual within and beyond the classroom: Evidence from an 8-year longitudinal study with repeated measurements. *Symposium on Diversity in Early Multilingualism.* Zurich, Switzerland.
 
 * <u>Wirtz, M. A.</u>, Rossmanith, A., Zbinden, L., & Pfenninger, S. (25.09.2026). Discourse-Pragmatic Skills Across Retirement: A Two-Year Longitudinal Study of Variation and Change in Anaphoric Expressions. *Discourse-pragmatic variation and change.* Salzburg, Austria.
 
