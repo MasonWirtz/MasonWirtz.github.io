@@ -101,7 +101,7 @@ This page houses a list of courses and workshops I have taught including teachin
 
 > ### Supervision
 
-* **Ramona Meier** (2025, MA Thesis, University of Zurich): “A web of interdependency. Investigating the causality of underlying third age learners’ EFL learning process” (joint supervision with Prof. Simone Pfenninger).
+* **Ramona Meier** (2025, MA thesis, University of Zurich): “A web of interdependency. Investigating the causality of underlying third age learners’ EFL learning process” (joint supervision with Prof. Simone Pfenninger).
 
 * **Svenja Früh** (2026, MA thesis, University of Zurich): “Practising job interviews with AI avatars: Effects of task repetition on L2 fluency and self-praise performance”.
 
