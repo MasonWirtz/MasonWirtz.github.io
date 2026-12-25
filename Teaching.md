@@ -107,7 +107,7 @@ This page houses a list of courses and workshops I have taught including teachin
 
 * **Dominik Mühlheim** (Spring 2026, BA thesis, University of Zurich): “Hopp Rhyntl. On the Differences between Language Attitudes towards the Traditional Dialect and Innovative Variants and their Correlation with Age and Immigration within the Rhine Valley”.
 
-* **Chiara Graetz** (Fall 2026, BA thesis, University of Zurich): “Putting Two and Two Together. The Role of Proficiency and Perceived Compositionality in English Idiom Comprehension”.
+* **Chiara Graetz** (Fall 2026, BA thesis, University of Zurich): “Putting two and two together. The role of proficiency and perceived compositionality in English idiom comprehension”.
 
 * **Seraina Wyss** (2026–2027, MA thesis, University of Zurich): “Real-time manifestations of accent-based biases and causal relations between hirability, professionalism, and likability in job interview settings”.
 
